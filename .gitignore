@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables (NEVER commit this - contains passwords!)
+.env
+backend/.env
+
+# Saved files (these are on your PC only)
+backend/saved_files/
+backend/uploads/
+
+# Temp files
+backend/uploads/temp/
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# React Native
+mobile-app/node_modules/
+mobile-app/android/.gradle
+mobile-app/android/app/build/
+mobile-app/android/local.properties
+mobile-app/.expo/
+
+# MongoDB
+*.sqlite

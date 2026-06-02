@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-auto-save",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "start": "react-native start",
+    "build-apk": "cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.24.0",
+    "axios": "^1.16.1",
+    "react": "18.2.0",
+    "react-native": "0.73.0",
+    "react-native-background-actions": "^4.1.0",
+    "react-native-fs": "^2.20.0",
+    "react-native-permissions": "^4.1.5",
+    "react-native-vector-icons": "^10.0.0"
+  }
+}
